@@ -130,7 +130,7 @@
         <td class="pick" data-col="splash" data-value="-13.5" aria-label="Timmy V 5-0">-13.5</td>
         <td class="pick" data-col="nats" data-value="" aria-label="NATS line"></td>
         <td class="pick" contenteditable="true" spellcheck="false" data-col="live" data-value="" aria-label="Live line"></td>
-        <td class="notes" contenteditable="true" spellcheck="false" data-col="notes" data-value="" aria-label="Notes"></td>
+        <td class="notes" contenteditable="true" spellcheck="false" data-col="notes" data-value="Lean: Dolphins +14" aria-label="Notes">Lean: Dolphins +14</td>
       </tr>
 <tr>
         <td class="when">Sun Dec 20 · 10:00am PT</td>
@@ -333,7 +333,7 @@
   (() => {
     const COLS = ["supercontest", "splash", "nats"];
     // Bobby's manual picks by home team: null = no highlight, number = highlight that line instead.
-    const OVERRIDES = {"Giants": -2.5, "Panthers": 3.5};
+    const OVERRIDES = {"Giants": -2.5, "Panthers": 3.5, "Packers": -13.5};
     function parseLine(cell) {
       if (!cell) return null;
       let s = (cell.textContent || "").trim();
