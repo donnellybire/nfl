@@ -284,7 +284,7 @@
         <td class="pick" data-col="splash" data-value="-3.5" aria-label="Timmy V 5-0">-3.5</td>
         <td class="pick" data-col="nats" data-value="" aria-label="NATS line"></td>
         <td class="pick" contenteditable="true" spellcheck="false" data-col="live" data-value="" aria-label="Live line"></td>
-        <td class="notes" contenteditable="true" spellcheck="false" data-col="notes" data-value="" aria-label="Notes"></td>
+        <td class="notes" contenteditable="true" spellcheck="false" data-col="notes" data-value="Under 45.5" aria-label="Notes">Under 45.5</td>
       </tr>
 <tr>
         <td class="when">Mon Dec 21 · 5:15pm PT</td>
@@ -298,7 +298,7 @@
         <td class="pick" data-col="splash" data-value="-10.5" aria-label="Timmy V 5-0">-10.5</td>
         <td class="pick" data-col="nats" data-value="" aria-label="NATS line"></td>
         <td class="pick" contenteditable="true" spellcheck="false" data-col="live" data-value="" aria-label="Live line"></td>
-        <td class="notes" contenteditable="true" spellcheck="false" data-col="notes" data-value="" aria-label="Notes"></td>
+        <td class="notes" contenteditable="true" spellcheck="false" data-col="notes" data-value="Patriots" aria-label="Notes">Patriots</td>
       </tr>
 </tbody>
       </table>
@@ -333,7 +333,7 @@
   (() => {
     const COLS = ["supercontest", "splash", "nats"];
     // Bobby's manual picks by home team: null = no highlight, number = highlight that line instead.
-    const OVERRIDES = {"Giants": -2.5, "Panthers": 3.5, "Packers": -13.5};
+    const OVERRIDES = {"Giants": -2.5, "Panthers": 3.5, "Packers": -13.5, "Chiefs": -10.5};
     function parseLine(cell) {
       if (!cell) return null;
       let s = (cell.textContent || "").trim();
